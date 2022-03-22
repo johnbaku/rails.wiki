@@ -1,0 +1,1 @@
+This is the footer. I have no clue what it does. 
